@@ -1,0 +1,12 @@
+{
+  "name": "swite-plugin-react",
+  "version": "0.1.0",
+  "description": "React support for the Swite build tool — transforms .tsx files and configures the React JSX runtime",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "keywords": ["swite", "react", "vite", "build-tool", "plugin"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/kibologic/swite-plugin-react.git" },
+  "peerDependencies": { "@kibologic/swite": ">=0.2.0", "react": ">=18.0.0", "react-dom": ">=18.0.0" }
+}
